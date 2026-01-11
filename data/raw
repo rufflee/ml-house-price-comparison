@@ -1,0 +1,7 @@
+This project uses the California Housing dataset.
+
+The dataset is downloaded automatically via scikit-learn using `fetch_california_housing()` when running `python main.py`.
+
+Source:
+- 1990 U.S. Census
+- Pace & Barry (1997)
